@@ -1,6 +1,7 @@
 const { SELECT } = require("sequelize/lib/query-types");
 const express = require('express')
 const UserController = require("../controllers/user_controller")
+const TarefaController = require("../controllers/tarefa_controller")
 
 function Routes(app) {
     app.get("/", (req, res) => { res.status(200).json({}); });

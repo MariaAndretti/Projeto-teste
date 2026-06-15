@@ -26,9 +26,9 @@ const User = database.define("User", {
     tableName: 'users',
     timestamp: true
    }
-)
+);
 
-/*const Tarefa = database.define("Tarefa", {
+const Tarefa = database.define("Tarefa", {
    id: {
       type: DataTypes.INTEGER,
       primaryKey: true,
@@ -60,6 +60,6 @@ const User = database.define("User", {
 
 )
 
-User.sync({alter: true})*/
+User.sync({alter: true})
 
 module.exports = User
